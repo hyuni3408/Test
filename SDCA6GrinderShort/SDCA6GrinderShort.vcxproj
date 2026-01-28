@@ -1,0 +1,402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>15.0</VCProjectVersion>
+    <ProjectGuid>{0c138236-e3e8-497f-98b6-4ee9cb6c12c9}</ProjectGuid>
+    <Keyword>MFCProj</Keyword>
+    <RootNamespace>SDCA6GrinderShort</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0.16299.0</WindowsTargetPlatformVersion>
+    <SccProjectName>SAK</SccProjectName>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v141</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+    <UseOfMfc>Dynamic</UseOfMfc>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_WINDOWS;_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalUsingDirectories>.\\include;%(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <AdditionalIncludeDirectories>$(ProejctDir)JHBiscuit\Include;$(ProjectDir)OpenEVision\Include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalLibraryDirectories>$(ProjectDir)OpenEVision\Lib;$(ProjectDir)JHBiscuit\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>JHBiscuit.lib</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>WIN32;_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>_WINDOWS;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalUsingDirectories>.\\include;%(AdditionalUsingDirectories)</AdditionalUsingDirectories>
+      <AdditionalIncludeDirectories>$(ProejctDir)JHBiscuit\Include;$(ProjectDir)OpenEVision\Include</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <AdditionalLibraryDirectories>$(ProjectDir)OpenEVision\Lib;$(ProjectDir)JHBiscuit\Lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalDependencies>JHBiscuit.lib</AdditionalDependencies>
+    </Link>
+    <Midl>
+      <MkTypLibCompatible>false</MkTypLibCompatible>
+      <ValidateAllParameters>true</ValidateAllParameters>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0412</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(IntDir);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="App_DefectManager.h" />
+    <ClInclude Include="BackgroundDeviceCheck.h" />
+    <ClInclude Include="BackgroundInterface.h" />
+    <ClInclude Include="CCamEuresysGrablinkFull.h" />
+    <ClInclude Include="CDlgEasyTool.h" />
+    <ClInclude Include="CDlgImageView.h" />
+    <ClInclude Include="CDlgLiveTool.h" />
+    <ClInclude Include="CImageLiveView.h" />
+    <ClInclude Include="CImageViewCustom.h" />
+    <ClInclude Include="CImageViewCustom_Extern.h" />
+    <ClInclude Include="CInspector_Crack.h" />
+    <ClInclude Include="Dbg\dbg.h" />
+    <ClInclude Include="Def_Color.h" />
+    <ClInclude Include="Def_stringConv.h" />
+    <ClInclude Include="DlgPropertyWnd.h" />
+    <ClInclude Include="DlgPropertyWnd_ParameterHeader.h" />
+    <ClInclude Include="InspectDefine.h" />
+    <ClInclude Include="JHBiscuit\Include\JHBiscuit.h" />
+    <ClInclude Include="PictureEx.h" />
+    <ClInclude Include="RavidPreHeaderFormView.h" />
+    <ClInclude Include="RavidTreeViewEx.h" />
+    <ClInclude Include="RavidTreeViewEx_Def.h" />
+    <ClInclude Include="SDCA6GrinderShort_Extern.h" />
+    <ClInclude Include="SequenceCam.h" />
+    <ClInclude Include="DlgLightCtrl.h" />
+    <ClInclude Include="FormViewTop.h" />
+    <ClInclude Include="ImageViewReference.h" />
+    <ClInclude Include="include\xxEnc852Serial.h" />
+    <ClInclude Include="LightCtrl.h" />
+    <ClInclude Include="CustomException.h" />
+    <ClInclude Include="Definition.h" />
+    <ClInclude Include="EventHandlerMain.h" />
+    <ClInclude Include="FormViewMain.h" />
+    <ClInclude Include="ImageViewMain.h" />
+    <ClInclude Include="ModelCtrl.h" />
+    <ClInclude Include="PcStatus.h" />
+    <ClInclude Include="SDCA6GrinderShort.h" />
+    <ClInclude Include="Resource.h" />
+    <ClInclude Include="SequenceMain.h" />
+    <ClInclude Include="stdafx.h" />
+    <ClInclude Include="targetver.h" />
+    <ClInclude Include="TcpPacket.h" />
+    <ClInclude Include="UtilClass\CtrlButtonST.h" />
+    <ClInclude Include="UtilClass\CtrlGradientButton.h" />
+    <ClInclude Include="UtilClass\CtrlLabel.h" />
+    <ClInclude Include="UtilClass\MVCriticalSection.h" />
+    <ClInclude Include="UtilClass\MVCsvFile.h" />
+    <ClInclude Include="UtilClass\TextProgressCtrl.h" />
+    <ClInclude Include="UtilClass\UtilCommFuncFile.h" />
+    <ClInclude Include="UtilClass\UtilCommon.h" />
+    <ClInclude Include="UtilClass\UtilLog.h" />
+    <ClInclude Include="UtilClass\UtilStringManager.h" />
+    <ClInclude Include="UtilClass\VisionSvcFileCleaner.h" />
+    <ClInclude Include="UtilErrLog.h" />
+    <ClInclude Include="UtilPCState.h" />
+    <ClInclude Include="VAlgorithmCls\AlgBase.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevBase.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevBlobSingle.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevCircleGauge.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevFilters.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevFind.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevImage.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevInitializer.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevLineGauge.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevMatch.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevMatrixCode.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevOCR.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevPointGauge.h" />
+    <ClInclude Include="VAlgorithmCls\AlgOevRectangleGauge.h" />
+    <ClInclude Include="VCommonCls\VisionObject.h" />
+    <ClInclude Include="VDefinitionCls\Definition.h" />
+    <ClInclude Include="VDefinitionCls\VfxDef3DModeling.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefBase.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefBaseEnum.h" />
+    <ClInclude Include="VDefinitionCls\vfxdefcolor.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefCommunications.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefEtc.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefFrameworkMessage.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefGeometry.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefImage.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefInspection.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefMainframeMessage.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefMathConst.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefMinMax.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefOEV.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefParamBase.h" />
+    <ClInclude Include="VDefinitionCls\VfxDefPlatform.h" />
+    <ClInclude Include="VisionProcess.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="App_DefectManager.cpp" />
+    <ClCompile Include="BackgroundDeviceCheck.cpp" />
+    <ClCompile Include="BackgroundInterface.cpp" />
+    <ClCompile Include="CCamEuresysGrablinkFull.cpp" />
+    <ClCompile Include="CDlgEasyTool.cpp" />
+    <ClCompile Include="CDlgImageView.cpp" />
+    <ClCompile Include="CDlgLiveTool.cpp" />
+    <ClCompile Include="CImageLiveView.cpp" />
+    <ClCompile Include="CImageViewCustom.cpp" />
+    <ClCompile Include="CImageViewCustom_Extern.cpp" />
+    <ClCompile Include="CInspector_Crack.cpp" />
+    <ClCompile Include="CInspector_Crack_Chipping.cpp" />
+    <ClCompile Include="CInspector_Crack_new.cpp" />
+    <ClCompile Include="CInspector_Crack_NoneUsed.cpp" />
+    <ClCompile Include="Dbg\Dbg.cpp" />
+    <ClCompile Include="DlgPropertyWnd.cpp" />
+    <ClCompile Include="PictureEx.cpp" />
+    <ClCompile Include="RavidPreHeaderFormView.cpp" />
+    <ClCompile Include="RavidTreeViewEx.cpp" />
+    <ClCompile Include="RavidTreeViewEx_ChcekBox.cpp" />
+    <ClCompile Include="RavidTreeViewEx_ComboBox.cpp" />
+    <ClCompile Include="RavidTreeViewEx_EditBox.cpp" />
+    <ClCompile Include="RavidTreeViewEx_IPAddress.cpp" />
+    <ClCompile Include="RavidTreeViewEx_Static.cpp" />
+    <ClCompile Include="RavidTreeViewEx_Title.cpp" />
+    <ClCompile Include="SDCA6GrinderShort_Extern.cpp" />
+    <ClCompile Include="SequenceCam.cpp" />
+    <ClCompile Include="DlgLightCtrl.cpp" />
+    <ClCompile Include="FormViewTop.cpp" />
+    <ClCompile Include="ImageViewReference.cpp" />
+    <ClCompile Include="LightCtrl.cpp" />
+    <ClCompile Include="CustomException.cpp" />
+    <ClCompile Include="EventHandlerMain.cpp" />
+    <ClCompile Include="FormViewMain.cpp" />
+    <ClCompile Include="ImageViewMain.cpp" />
+    <ClCompile Include="ModelCtrl.cpp" />
+    <ClCompile Include="PcStatus.cpp" />
+    <ClCompile Include="SDCA6GrinderShort.cpp" />
+    <ClCompile Include="SequenceMain.cpp" />
+    <ClCompile Include="stdafx.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="TcpPacket.cpp" />
+    <ClCompile Include="UtilClass\CtrlButtonST.cpp" />
+    <ClCompile Include="UtilClass\CtrlGradientButton.cpp" />
+    <ClCompile Include="UtilClass\CtrlLabel.cpp" />
+    <ClCompile Include="UtilClass\MVCsvFile.cpp" />
+    <ClCompile Include="UtilClass\TextProgressCtrl.cpp" />
+    <ClCompile Include="UtilClass\UtilCommFuncFile.cpp" />
+    <ClCompile Include="UtilClass\UtilCommon.cpp" />
+    <ClCompile Include="UtilClass\UtilLog.cpp" />
+    <ClCompile Include="UtilClass\UtilStringManager.cpp" />
+    <ClCompile Include="UtilClass\VisionSvcFileCleaner.cpp" />
+    <ClCompile Include="UtilErrLog.cpp" />
+    <ClCompile Include="UtilPCState.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgBase.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevBase.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevBlobSingle.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevCircleGauge.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevFilters.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevFind.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevImage.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevInitializer.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevLineGauge.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevMatch.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevMatrixCode.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevOCR.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevPointGauge.cpp" />
+    <ClCompile Include="VAlgorithmCls\AlgOevRectangleGauge.cpp" />
+    <ClCompile Include="VDefinitionCls\VDefinitionCls.cpp" />
+    <ClCompile Include="VDefinitionCls\VfxDefImage.cpp" />
+    <ClCompile Include="VisionProcess.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="SDCA6GrinderShort.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="res\SDCA6GrinderShort.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\icon1.ico" />
+    <Image Include="res\icon\CAM_ICON_20.ico" />
+    <Image Include="res\icon\favicon.ico" />
+    <Image Include="res\icon\GEAR_ICON_20.ico" />
+    <Image Include="res\icon\LIGHT_ICON_20.ico" />
+    <Image Include="res\icon\LOG_ICON_28.ico" />
+    <Image Include="res\icon\START_DEV.ico" />
+    <Image Include="res\icon\SYSTEM_ICON_28.ico" />
+    <Image Include="res\icon\TEACHING_ICON_20.ico" />
+    <Image Include="res\icon\USER_ICON_WHITE_28.ico" />
+    <Image Include="res\LedGreen.ico" />
+    <Image Include="res\LedNone.ico" />
+    <Image Include="res\LIGHT_ICON_28.ico" />
+    <Image Include="res\LIGHT_ICON_28.png" />
+    <Image Include="res\LOGIN_ICON_28.ico" />
+    <Image Include="res\LOGIN_ICON_28.png" />
+    <Image Include="res\LOG_ICON_28.ico" />
+    <Image Include="res\LOG_ICON_28.png" />
+    <Image Include="res\RavidMainFrame.ico" />
+    <Image Include="res\RECIPE_ICON_28.ico" />
+    <Image Include="res\RECIPE_ICON_28.png" />
+    <Image Include="res\START_ICON__28.ico" />
+    <Image Include="res\START_ICON__28.png" />
+    <Image Include="res\STOP_ICON_28.ico" />
+    <Image Include="res\STOP_ICON_28.png" />
+    <Image Include="res\SYSTEM_ICON_28.ico" />
+    <Image Include="res\SYSTEM_ICON_28.png" />
+    <Image Include="res\USER_ICON_DEV_28.ico" />
+    <Image Include="res\USER_ICON_ENG_28.ico" />
+    <Image Include="res\USER_ICON_OP_28.ico" />
+    <Image Include="res\USER_ICON_WHITE_28.ico" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

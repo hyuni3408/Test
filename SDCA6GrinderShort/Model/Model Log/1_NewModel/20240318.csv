@@ -1,0 +1,3 @@
+Type,Time,Light,Light_Value_LT,Light_Value_LB,Light_Value_RT,Light_Value_RB,Light_Ontime_LT,Light_Ontime_LB,Light_Ontime_RT,Light_Ontime_RB,
+Original,09 02 59,NULL,250,0,250,0,50,50,50,50,
+Original,17 00 35,NULL,250,0,250,0,50,50,50,50,
